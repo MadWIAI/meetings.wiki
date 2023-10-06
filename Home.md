@@ -1,4 +1,10 @@
-# Catering
+# Locations
+## Madison Central Library
+* 201 W Mifflin St
+Madison, WI 53703
+* 608-266-6300
+
+### Catering
 Madison Central Library has a list of approved caterers that must be used if food is brought to that location.
 
 [2023 Approved Caterers for Central Library.pdf](https://github.com/MadWIAI/meetings/files/12792242/2023.Approved.Caterers.for.Central.Library.pdf)
