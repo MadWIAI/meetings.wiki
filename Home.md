@@ -5,9 +5,11 @@ Madison, WI 53703
 * 608-266-6300
 
 ### Catering
-Madison Central Library has a list of approved caterers that must be used if food is brought to that location.
+Madison Central Library has a list of approved caterers that must be used if catered food is brought to that location.
 
 [2023 Approved Caterers for Central Library.pdf](https://github.com/MadWIAI/meetings/files/12792242/2023.Approved.Caterers.for.Central.Library.pdf)
+
+We are allowed to bring food in if it is not catered! I got a verbal confirmation from the library when I asked about bringing in Ian's Pizzas. They are on the approved catering list. The situation may be different if food is brought in from a place not on their list. If you want to do that, check in with the library again.
 
 # Ian's Pizza
 * Actual [catering](https://ianspizza.com/catering/madison-area-catering/) is minimum 100 people
