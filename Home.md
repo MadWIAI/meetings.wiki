@@ -1,3 +1,23 @@
+# Meeting Checklist
+* Meeting Location - confirm meeting date and time with physical event location. They may need to coordinate staff to have the building open, clean up, etc.
+* Speaker
+  * confirm meeting date and time
+  * Set up a separate call with them before the event if they are remote to test microphones, audio quality, slide presentation tools, and image resolution if they are showing code
+* Meetup Event Post
+  * Virtual meeting link, either Zoom or Google Meet.
+  * Sponsor Information
+  * Speaker Information
+  * GitHub page and Slack Channel
+* Food
+  * Place food order a day or two before the meeting when a good estimation of attendance is known
+  * If delivery is not being used, know who will be picking up the food and getting it to the meeting location and make sure the restaurant has their contact information
+  * If a sponsor is paying for food, give them a number to call to the restaurant for them to give their credit card information after the order is placed.
+* Tech: Laptop, Microphones
+* Post-Meeting
+  * Add speaker and sponsor slides, and meeting recording (if applicable) to the GitHub files
+  * Think about what went well and what didn't so you can make adjustments for the next meeting
+
+
 # Locations
 ## Madison Central Library
 * 201 W Mifflin St
@@ -10,6 +30,8 @@ Madison Central Library has a list of approved caterers that must be used if cat
 [2023 Approved Caterers for Central Library.pdf](https://github.com/MadWIAI/meetings/files/12792242/2023.Approved.Caterers.for.Central.Library.pdf)
 
 We are allowed to bring food in if it is not catered! I got a verbal confirmation from the library when I asked about bringing in Ian's Pizzas. They are on the approved catering list. The situation may be different if food is brought in from a place not on their list. If you want to do that, check in with the library again.
+
+The library will provide a clean up crew after the meeting who will take care of any extra food we are not able to carry out.
 
 # Ian's Pizza
 * Actual [catering](https://ianspizza.com/catering/madison-area-catering/) is minimum 100 people
@@ -45,4 +67,6 @@ Smokey the Bandit 16" $23.46 | 20" $31.28
 One per person
 
 9 bread sticks + 3 sauces | $10
+
+**For the October 2023 meeting, 14 - 16" pizzas and 50 breadsticks came out to 33.52. Be sure to ask for paper plates and napkins from Ian's as they are not automatically provided.**
 
