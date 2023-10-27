@@ -68,5 +68,5 @@ One per person
 
 9 bread sticks + 3 sauces | $10
 
-**For the October 2023 meeting, 14 - 16" pizzas and 50 breadsticks came out to 33.52. Be sure to ask for paper plates and napkins from Ian's as they are not automatically provided.**
+**For the October 2023 meeting, 14 - 16" pizzas and 50 breadsticks came out to $333.52. Be sure to ask for paper plates and napkins from Ian's as they are not automatically provided.**
 
